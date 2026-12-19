@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Lost &amp; Found Portal — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<header class="site-header">
+  <a class="logo" href="index.html"><span class="mark">🔎</span> Campus Lost &amp; Found</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="index.html" class="active">Home</a>
+    <a href="browse.html">Browse items</a>
+    <a href="report.html">Report an item</a>
+    <a href="about.html">About</a>
+    <a class="nav-cta" href="report.html">＋ Post item</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-tag">🎓 Your campus, reunited</span>
+      <h1>Lost something on campus?<br>Let's get it back to you.</h1>
+      <p class="lead">One place for students and staff to report lost items and found items. Post it, search it, contact the finder, and reunite.</p>
+
+      <form class="quick-search" action="browse.html" method="get">
+        <input type="search" name="q" placeholder="Search a lost or found item…" aria-label="Search items">
+        <button type="submit" class="btn-primary">Search</button>
+      </form>
+
+      <div class="hero-actions">
+        <a class="btn btn-light" href="report.html?type=lost">😟 Report a lost item</a>
+        <a class="btn btn-outline" href="report.html?type=found">🙌 Report a found item</a>
+      </div>
+    </div>
+
+    <div class="hero-stats" aria-label="Portal statistics">
+      <div class="stat">
+        <div class="ico">😟</div>
+        <div><div class="num" id="statLost">0</div><div class="lbl">Open lost reports</div></div>
+      </div>
+      <div class="stat">
+        <div class="ico">🙌</div>
+        <div><div class="num" id="statFound">0</div><div class="lbl">Found items waiting</div></div>
+      </div>
+      <div class="stat">
+        <div class="ico">🎉</div>
+        <div><div class="num" id="statReturned">0</div><div class="lbl">Items returned</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- Latest reports -->
+  <section class="block" id="latest">
+    <div class="section-head">
+      <div>
+        <h2>Latest reports</h2>
+        <p>Fresh lost and found posts from your campus.</p>
+      </div>
+      <a class="see-all" href="browse.html">View all items →</a>
+    </div>
+    <div class="grid" id="latestGrid"></div>
+  </section>
+
+  <!-- How it works -->
+  <section class="block" id="how">
+    <div class="section-head">
+      <div>
+        <h2>How it works</h2>
+        <p>Three simple steps to get your item back.</p>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Post the item</h3>
+        <p>Lost something? Post the details. Found something? Post that too. Add where and when.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Search and match</h3>
+        <p>Use the search and filters to find a matching report. Check both lost and found lists.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Contact and collect</h3>
+        <p>Contact the person who posted it. Verify the item and hand it over safely on campus.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="block" id="categories">
+    <div class="section-head">
+      <div>
+        <h2>Browse by category</h2>
+        <p>Jump straight to the kind of item you are looking for.</p>
+      </div>
+    </div>
+    <div class="chips">
+      <a class="chip" href="browse.html?category=Electronics">💻 Electronics</a>
+      <a class="chip" href="browse.html?category=ID%20Card">🪪 ID Card</a>
+      <a class="chip" href="browse.html?category=Books%20%26%20Notes">📚 Books &amp; Notes</a>
+      <a class="chip" href="browse.html?category=Keys">🔑 Keys</a>
+      <a class="chip" href="browse.html?category=Bag">🎒 Bag</a>
+      <a class="chip" href="browse.html?category=Clothing">👕 Clothing</a>
+      <a class="chip" href="browse.html?category=Accessories">🎧 Accessories</a>
+      <a class="chip" href="browse.html?category=Other">📦 Other</a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block">
+    <div class="cta-band">
+      <div>
+        <h2>Found something? Lost something?</h2>
+        <p>Post it in less than a minute and help someone on campus get their item back.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="report.html?type=found">🙌 Post a found item</a>
+        <a class="btn btn-outline" href="report.html?type=lost">😟 Post a lost item</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div><strong>Campus Lost &amp; Found Portal</strong> · Helping students and staff reunite with their things.</div>
+    <div class="footer-links">
+      <a href="index.html">Home</a> · <a href="browse.html">Browse</a> · <a href="report.html">Report</a> · <a href="about.html">About</a>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
