@@ -1,0 +1,51 @@
+
+class Student {
+
+    // Private data members
+    private String name;
+    private int age;
+    private double marks;
+
+    // Setter methods
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public void setMarks(double marks) {
+        this.marks = marks;
+    }
+
+    // Getter methods
+    public String getName() {
+        return name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public double getMarks() {
+        return marks;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Student s1 = new Student();
+
+        // Setting values using Setter
+        s1.setName("Ajay");
+        s1.setAge(21);
+        s1.setMarks(85.5);
+
+        // Getting values using Getter
+        System.out.println("Student Name: " + s1.getName());
+        System.out.println("Student Age: " + s1.getAge());
+        System.out.println("Student Marks: " + s1.getMarks());
+    }
+}
